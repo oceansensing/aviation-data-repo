@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "airports",
+ "title": "Airports, heliports and seaplane bases of the world, with their runways and frequencies (OurAirports)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T03:23:28Z",
+ "updated": "2026-12-17T03:22:07Z",
+ "hour": "2026-12-17T02:53:53Z",
+ "modelRun": null,
+ "source": "OurAirports",
+ "hours": [
+  "2026-12-17T02:53:53Z"
+ ],
+ "files": {
+  "airports.json": {
+   "bytes": 16321911,
+   "sha256": "3890cae32023fe90ff03a456828940d1bb96833c3f97e7c3fe3f18821d9c2eb7"
+  }
+ },
+ "trees": {
+  "land/airports": "6615f7973772"
+ }
+}
