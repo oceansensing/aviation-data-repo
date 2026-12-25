@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "military-training-routes",
+ "title": "Military training routes: IR, VR and SR routes' centerlines, widths and altitudes (FAA)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-25T14:23:55Z",
+ "began": "2026-12-25T14:23:40Z",
+ "updated": "2026-12-24T09:07:54Z",
+ "hour": "2026-12-24T09:01:00Z",
+ "modelRun": null,
+ "source": "Federal Aviation Administration, Aeronautical Information Services",
+ "hours": [
+  "2026-12-24T09:01:00Z"
+ ],
+ "files": {
+  "military-training-routes.json": {
+   "bytes": 1688177,
+   "sha256": "541605249f32b9614bd05a1015233af706985224d5793bc58b9c8746a667a89b"
+  }
+ },
+ "trees": {
+  "land/military-training-routes": "615f5661a3ad"
+ }
+}

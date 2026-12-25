@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "special-use-airspace",
+ "title": "Special-use airspace: restricted, prohibited, warning and alert areas and military operations areas, each altitude band with its times of use and controlling agency (FAA)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-25T14:23:55Z",
+ "began": "2026-12-25T14:23:24Z",
+ "updated": "2026-12-24T09:07:54Z",
+ "hour": "2026-12-24T09:01:00Z",
+ "modelRun": null,
+ "source": "Federal Aviation Administration, Aeronautical Information Services",
+ "hours": [
+  "2026-12-24T09:01:00Z"
+ ],
+ "files": {
+  "special-use-airspace.json": {
+   "bytes": 2641630,
+   "sha256": "67e9d59482d0260a077a2cc4104c4036a7fd54f198cfca58ae37cae735944283"
+  }
+ },
+ "trees": {
+  "land/special-use-airspace": "5561a363e708"
+ }
+}
